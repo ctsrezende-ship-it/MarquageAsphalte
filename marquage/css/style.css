@@ -6,7 +6,7 @@ animation apparition, apparition progressive de bannière d'acceuil */
 
 /* utilisation du flexbox 
 display flex pour activer
-flex engs, pour place les langues vers la droite
+flex end, pour place les langues vers la droite
 space between pour espacer la navigation 
 align-items center, centre le tout
 flex wrap  */

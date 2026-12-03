@@ -1,3 +1,19 @@
+
+/* idées de transitions --> 
+transition background color, changement progressif des boutons de navigations lors du hover
+transition transform aggrandissement blocs dans galeres
+animation apparition, apparition progressive de bannière d'acceuil */
+
+/* utilisation du flexbox 
+display flex pour activer
+flex engs, pour place les langues vers la droite
+space between pour espacer la navigation 
+align-items center, centre le tout
+flex wrap  */
+
+/* GRID, css grid dans galerie de services pour 2 colones de largeur égales */
+
+
 * {
     margin: 0;
     padding: 0;
@@ -9,6 +25,26 @@ body {
     font-family: Arial, sans-serif;
 }
 
+/* langues */
+
+.langues {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    background-color: #FF4E02;
+    padding: 10px;
+}
+
+.langues span {
+    background-color: #FFF9ED;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 /* navigation FLEXBOX */
 
 nav {
@@ -17,6 +53,10 @@ nav {
     align-items: center;
     background-color: #FFF9ED;
     padding: 20px;
+}
+
+nav h2 span {
+    color: #FF4E02;
 }
 
 .menu {
@@ -40,12 +80,13 @@ nav {
 }
 
 /* page acceuil */
-
 .accueil img {
     width: 100%;
     display: block;
     animation: apparition 1s;
 }
+
+/* page d'acceuil petite animation*/
 
 @keyframes apparition {
     from {
@@ -58,7 +99,6 @@ nav {
 }
 
 /* page services */
-
 .services {
     background-image: url("../img/orange_lights.png");
     background-size: cover;
@@ -71,15 +111,22 @@ nav {
 .services h1 {
     margin-bottom: 20px;
     font-size: 40px;
+    border-bottom: 4px solid #FF4E02;
+    width: fit-content;
+    padding-bottom: 10px;
 }
 
 .services p {
     max-width: 400px;
     font-size: 25px;
+    font-weight: bold;
+}
+
+.services p span {
+    color: #FF4E02;
 }
 
 /* galerie grid */
-
 .galerie {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -88,13 +135,16 @@ nav {
     background-color: #FFF9ED;
 }
 
-.galerie img {
-    width: 100%;
+.galerie div {
+    background-color: #393131;
     height: 300px;
-    object-fit: cover;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+    padding: 20px;
     transition: transform 0.3s;
 }
 
-.galerie img:hover {
+.galerie div:hover {
     transform: scale(1.05);
 }

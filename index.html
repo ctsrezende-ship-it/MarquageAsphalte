@@ -3,6 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&display=swap" rel="stylesheet">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arima:wght@100..700&family=Big+Shoulders:opsz,wght@10..72,100..900&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="marquage/css/style.css">
     <title>Accueil</title>
 </head>
@@ -12,8 +21,17 @@
             <span>fr</span>
             <span>en</span>
         </div>
+
         <nav>
-            <h2><span>Marquage</span> Asphalte</h2>
+            <a href="index.html" class="marque">
+                <h2><span>Marquage</span> Asphalte</h2>
+            </a>
+            
+            <input type="checkbox" id="menu-toogle" aria-label="Ouvrir le menu">
+            <label for="menu-toogle" class="hamburger">
+                <span></span><span></span><span></span>
+            </label>
+
             <div class="menu">
             <a href="index.html">Accueil</a>
             <a href="services.html">Services</a>
@@ -22,12 +40,48 @@
             </div>
         </nav>
     </header>
+
     <main>
         <section class="accueil">
-            <h1>
-    <img src="marquage/img/logo.png" alt="Marquage Asphalte">
-            </h1>
+            <h1><img src="marquage/img/logo.png" alt="Marquage Asphalte"></h1>
+        </section>
+
+        <section class="liste-services">
+            <ul>
+                <li>Peinture de lignes</li>
+                <li>Marquage de lignes</li>
+                <li>Scellement de l'asphalte</li>
+                <li>Effacement de lignes permanentes ou temporaires</li>
+                <li>Lignes d'intérieur de sécurité</li>
+                <li><a href="services.html" class="pilule">Voir nos services</a></li>
+            </ul>
+        </section>
+
+        <section class="apropos">
+            <div class="blocs">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+            <h2>À propos de nous...</h2>
+        </section>
+
+        <section class="apropos-texte">
+            <p>Nous sommes une entreprise familiale qui dessert la région 
+                de Montréal, la Rive-Nord, la Rive-Sud, l’Ouest-de-l’Île, 
+                l’Est de Montréal ainsi que les Cantons-de-l’Est.
+            </p>
+
+            <p>Nous utilisons des équipements de marquage de lignes 
+                ultramodernes, régulièrement entretenus et maintenus en 
+                excellent état
+            </p>
         </section>
     </main>
+
+    <footer>
+        <p>Pour plus d’information: 514-630-5341</p>
+        <a href="#" class="btn-contact">Contactez-nous!</a>
+    </footer>
 </body>
 </html>

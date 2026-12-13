@@ -3,6 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&display=swap" rel="stylesheet">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arima:wght@100..700&family=Big+Shoulders:opsz,wght@10..72,100..900&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="marquage/css/style.css">
     <title>Services</title>
 </head>
@@ -12,16 +21,26 @@
             <span>fr</span>
             <span>en</span>
         </div>
+
         <nav>
-            <h2><span>Marquage</span> Asphalte</h2>
+            <a href="index.html" class="marque">
+                <h2><span>Marquage</span> Asphalte</h2>
+            </a>
+            
+            <input type="checkbox" id="menu-toogle" aria-label="Ouvrir le menu">
+            <label for="menu-toogle" class="hamburger">
+                <span></span><span></span><span></span>
+            </label>
+
             <div class="menu">
-                <a href="index.html">Accueil</a>
-                <a href="services.html">Services</a>
-                <a href="#">Projets</a>
-                <a href="#">Contact</a>
+            <a href="index.html">Accueil</a>
+            <a href="services.html">Services</a>
+            <a href="#">Projets</a>
+            <a href="#">Contact</a> 
             </div>
         </nav>
         </header>
+        
         <main>
         <section class="services">
             <h1>Nos services</h1>
@@ -29,6 +48,7 @@
                 <span>stationnement.</span>
             </p>
         </section>
+
         <section class="galerie">
             <div>Image 1</div>
             <div>Image 2</div>
@@ -36,6 +56,32 @@
             <div>Image 4</div>
         </section>
 
+        <section class="bande-marque">
+            <h2>Marquage <span>Asphalte</span></h2>
+        </section>
+
+        <section class="description">
+            <h2>Nos services</h2>
+            <p>
+                Que ce soit un projet pour une fois ou à un contrat de 
+                maintenance, Marquage Asphalte est votre meilleur choix 
+                pour un service rapide et un travail de qualité.
+            </p>
+            <p>
+                Nous allons peinture, étanchéité, etc. Juste nous dire ce 
+                que vous avez besoin et nous allons passer à l'action.
+            </p>
+            <p>
+                Appelez-nous et on aura le plaisir de bien répondre à vos 
+                besoins.
+            </p>
+        </section>
         </main>
+
+        <footer>
+            <p>Pour plus d’information: 514-630-5341</p>
+            <a href="#" class="btn-contact">Contactez-nous!</a>
+        </footer>
+
         </body>
         </html>
